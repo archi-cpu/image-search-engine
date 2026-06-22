@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Search Engine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🔍 Image Search Engine</h1>
+    <p>Search millions of images instantly</p>
+  </header>
+
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="Search for images... (e.g. mountains, cats, cars)" />
+    <button id="searchBtn" onclick="searchImages()">Search</button>
+  </div>
+
+  <div id="results" class="results-grid"></div>
+  <div id="loadMore" class="load-more-container" style="display:none;">
+    <button onclick="loadMore()">Load More</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
